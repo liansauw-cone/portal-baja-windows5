@@ -1,0 +1,38 @@
+PORTAL BAJA UNTUK WINDOWS
+
+CARA 1 - LANGSUNG PAKAI, TANPA INTERNET
+1. Klik kanan ZIP ini, pilih Extract All.
+2. Buka foldernya, klik dua kali "Buka Portal Baja.bat".
+   Kalau Windows menahannya, klik dua kali index.html saja.
+
+CARA 2 - PASANG SEBAGAI APLIKASI
+1. Unggah semua file ke repositori GitHub baru, misalnya portal-baja-windows.
+   Jangan dicampur dengan repositori versi Android.
+2. Settings > Pages > branch main, folder / (root), Save.
+3. Buka alamatnya di Microsoft Edge, lalu menu ... > Apps > Install this site as an app.
+   Atau masukkan alamat itu ke pwabuilder.com dan pilih paket Windows.
+
+CARA MEMAKAI GAMBAR
+- Roda tetikus: perbesar dan perkecil. Klik dua kali: tampilkan semua.
+- Tarik bidang kosong atau tombol kanan: geser gambar. 
+- Di 3D: tarik untuk memutar, Shift + tarik untuk menggeser, klik dua kali pada batang untuk mendekat.
+- Klik angka ukuran berwarna biru untuk mengetik nilai baru.
+- Tarik titik bulat biru untuk mengubah ukuran langsung.
+- Klik batang untuk melihat dan mengganti profilnya.
+- Pintu dan jendela: buka tampak Depan, Belakang, Kiri, Kanan, atau Denah, pilih alatnya, lalu klik dinding.
+- Dinding bata: tombol Dinding bata, isi tinggi tiap sisi.
+- Kotak alat di kiri, tab gambar di atas, Navigator dan data di kanan, hasil kekuatan di kanan bawah.
+- Gambar kerja: tab Navigator di kanan. Tambah atau hapus lantai, potongan, dan tampak, lalu Unduh PDF atau Cetak.
+- Edit satuan: di Gambar bebas, klik batang di 3D lalu pilih Berlaku untuk.
+  Dari Portal atap atau Lantai dak: klik batang, tekan Edit satu per satu.
+- Mulai gambar baru: menu File, Proyek baru. Gudang dengan dak kantor sudah ada pilihannya.
+- Rangka cladding (dinding spandek) adalah tambahan: menu Bangunan, Rangka cladding.
+- Proyek lama tersimpan sendiri di menu File, Proyek saya.
+- Dak dari grid kolom: menu Bangunan, Buat dak dari grid kolom.
+- Denah: di Gambar bebas, Navigator, Denah Lantai. Alat Kolom dan Balok bisa langsung dipakai.
+- Pondasi: tab Pondasi di kanan. Isi daya dukung tanah sesuai hasil sondir.
+- Sokong kolom dan lubang angin: tombol Sokong atau Angin di kotak alat kiri, atau menu Bangunan.
+- Jenis sambungan: klik baut atau pelat di 3D, lalu Ganti jenis.
+- Gambar bebas: V pilih, B batang, T tumpuan, P beban, Delete hapus, Ctrl+Z urungkan.
+
+Hasil hitungan adalah hitungan awal dan perlu diperiksa insinyur struktur.
